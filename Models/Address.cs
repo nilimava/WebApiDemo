@@ -1,0 +1,18 @@
+﻿namespace WebApiDemo.Models
+{
+    public class Address
+    {
+        public int AddressId { get; set; }
+        public int? StudentId { get; set; }
+
+        public Student Student { get; set; }
+
+        public string AddressLine1 { get; set; }
+        public string AddressLine2 { get; set; }
+        public string City { get; set; }
+        public string State { get; set; }
+
+        public string PostalCode { get; set; }  
+
+    }
+}
