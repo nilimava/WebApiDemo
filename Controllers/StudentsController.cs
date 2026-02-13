@@ -112,10 +112,7 @@ namespace WebApiDemo.Controllers
             return NoContent();
         }
 
-private void Delete()
-        {
-           
-        }
+
     }
 }
 
